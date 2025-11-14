@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('../public/background.jpg');
+    background-size: cover;
+    background-position: center;
+    font-family: 'Cinzel', serif;
+    color: #e3d5ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-repeat: no-repeat;
+}
+
+.container {
+    background: rgba(20, 0, 30, 0.7);
+    padding: 40px;
+    border-radius: 12px;
+    text-align: center;
+    width: 400px;
+    backdrop-filter: blur(4px);
+}
+
+.title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #c59eff;
+}
+
+.druid-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #2c0f3a;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    background: #61106d;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #8c14a3;
+}
+
+#forestResponse {
+    margin-top: 25px;
+    font-size: 18px;
+    color: #ffb7ff;
+}
+
+@keyframes glow {
+    0% { text-shadow: 0 0 5px #ff00ea; }
+    50% { text-shadow: 0 0 15px #ff55ff; }
+    100% { text-shadow: 0 0 5px #ff00ea; }
+}
+
+.awakened {
+    animation: glow 2s infinite;
+}
+
